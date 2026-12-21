@@ -128,7 +128,7 @@ function App() {
         <Accommodation />
         <CTASection />
         <MeetTheTeam />
-        <WhyTravelWithUs />
+        {/* <WhyTravelWithUs /> */}
         <RedPanda />
         <Story />
         <FAQs />

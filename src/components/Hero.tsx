@@ -96,12 +96,14 @@ export default function Hero() {
           </button>
 
           <button
-            type="button"
-            onClick={() => scrollToSection('accommodation')}
-            className="rounded-sm border border-white/60 bg-white/5 px-8 py-4 text-sm font-medium tracking-wide text-white transition-all duration-300 hover:-translate-y-1 hover:bg-white/15"
-          >
-            View Accommodation
-          </button>
+  type="button"
+  onClick={() => {
+    window.location.href = '/accommodation-at-red-panda';
+  }}
+  className="rounded-sm border border-white/60 bg-white/5 px-8 py-4 text-sm font-medium tracking-wide text-white transition-all duration-300 hover:-translate-y-1 hover:bg-white/15"
+>
+  View Accommodation
+</button>
         </div>
       </div>
 

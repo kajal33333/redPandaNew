@@ -1,10 +1,8 @@
 
 node_modules/
 dist/
-.env
-.env.local
-.env.production
 *.log
 
 tsc-out*.txt
 typecheck-out*.txt
+config.bat

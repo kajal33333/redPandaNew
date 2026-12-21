@@ -26,7 +26,7 @@ export default function FAQs() {
           <div className="w-16 h-px bg-rust-400 mx-auto" />
         </div>
 
-        <div className="space-y-3 max-w-3xl mx-auto">
+        <div className="space-y-3 max-w-7xl mx-auto">
           {faqs.items.map((item, index) => {
             const isOpen = openIndex === index;
 
@@ -69,9 +69,10 @@ export default function FAQs() {
                 >
                   <div className="overflow-hidden">
                     <div className="ml-[3.7rem] border-t border-[#e1d8cb] px-5 pb-7 pt-5 md:ml-[4.4rem] md:px-7">
-                      <p className="text-sm font-light leading-[2] text-[#626057] md:text-base">
-                        {item.a}
-                      </p>
+                      <div
+                        className="faq-answer text-[13px] font-light leading-[1.75] text-[#626057] md:text-sm"
+                        dangerouslySetInnerHTML={{ __html: item.a }}
+                      />
                     </div>
                   </div>
                 </div>

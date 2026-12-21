@@ -82,6 +82,8 @@ const experiences: ExperienceItem[] = [
   },
 ];
 
+const AUTO_ADVANCE_MS = 5000;
+
 export default function RidgeExperiences({
   embedded = false,
 }: {
@@ -114,6 +116,14 @@ export default function RidgeExperiences({
     window.addEventListener('hashchange', syncFromHash);
     return () => window.removeEventListener('hashchange', syncFromHash);
   }, []);
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      setActiveIndex((current) => (current + 1) % experiences.length);
+    }, AUTO_ADVANCE_MS);
+
+    return () => window.clearTimeout(timer);
+  }, [activeIndex]);
 
   const content = (
     <div
@@ -298,9 +308,7 @@ export default function RidgeExperiences({
               </div>
             )}
 
-            <p className="text-[11px] font-light uppercase tracking-widest leading-relaxed text-stone-dark/35">
-              {active.section.note}
-            </p>
+            
           </div>
         </div>
     </div>

@@ -167,3 +167,34 @@ body {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
+/* FAQ answer rich text (HTML rendered via dangerouslySetInnerHTML) */
+.faq-answer p {
+  margin-bottom: 0.6rem;
+  line-height: 1.75;
+}
+
+.faq-answer p:last-child {
+  margin-bottom: 0;
+}
+
+.faq-answer strong {
+  font-weight: 600;
+  color: var(--color-stone-dark);
+}
+
+/* Tailwind preflight removes list bullets, so restore them here */
+.faq-answer ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.faq-answer ul:last-child {
+  margin-bottom: 0;
+}
+
+.faq-answer li {
+  margin-bottom: 0.2rem;
+  line-height: 1.75;
+}
